@@ -1,0 +1,18 @@
+[project]
+name = "tribble-lite"
+version = "0.1.0"
+description = "A Student Management System built using Python"
+readme = "README.md"
+license = "UNLICENSE"
+authors = [
+    {name = "Jim Hall"}
+]
+requires-python = "~=3.15"
+dependencies = []
+
+[project.scripts]
+tribble-lite = "tribble_lite:cli"
+
+[build-system]
+requires = [ "setuptools" ]
+build-backend = "setuptools.build_meta"
